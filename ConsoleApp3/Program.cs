@@ -10,7 +10,7 @@ namespace ConsoleApp3
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("всем пока, я покидываю группу");
+            Console.WriteLine("всем пока, я покидываю группу :(");
             Console.ReadKey(); 
         }
     }
